@@ -1,693 +1,299 @@
 <!DOCTYPE html>
-<!--[if lt IE 9 ]><html class="no-js oldie" lang="en"> <![endif]-->
-<!--[if IE 9 ]><html class="no-js oldie ie9" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!-->
-<html class="no-js" lang="en">
-<!--<![endif]-->
-
+<html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conor Byrne | Editor &amp; Supervising Editor</title>
+<meta name="description" content="Conor Byrne, Editor and Supervising Editor. Selected work for ILM, MPC, Goodbye Kansas and more.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230e0e0e'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='800' letter-spacing='-2' text-anchor='middle' fill='%23ffffff'%3ECB%3C/text%3E%3C/svg%3E">
 
-    <!--- basic page needs
-    ================================================== -->
-    <meta charset="utf-8">
-    <title>Conor Byrne</title>
-    <meta name="description" content="">
-    <meta name="author" content="">
+<!-- Link previews (LinkedIn, iMessage, Slack, WhatsApp). Replace the two URLs with your real subdomain. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Conor Byrne | Editor &amp; Supervising Editor">
+<meta property="og:description" content="Selected work for ILM, MPC, Goodbye Kansas and more.">
+<meta property="og:url" content="https://portfolio.conorbyrne.com/">
+<meta property="og:image" content="https://portfolio.conorbyrne.com/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-    <!-- mobile specific metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0e0e0e; --fg:#eaeaea; --muted:#8a8a8a; --accent:#faec09; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font:16px/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; }
+  a { color:inherit; text-decoration:none; }
+  header { position:relative; z-index:60; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:20px 3vw 12px; }
+  header h1 { grid-column:2; text-align:center; font-size:clamp(1.6rem,4vw,2.6rem); line-height:.88; letter-spacing:-.04em; text-transform:uppercase; font-weight:800; }
+  header h1 span { display:block; }
+  .menu-btn { grid-column:1; justify-self:start; background:none; border:0; color:inherit; font:inherit; font-size:.85rem; font-weight:600; letter-spacing:.02em; cursor:pointer; padding:8px 0; }
+  .contact-link { grid-column:3; justify-self:end; background:none; border:0; color:inherit; font:inherit; font-size:.85rem; font-weight:600; letter-spacing:.02em; cursor:pointer; padding:8px 0; }
+  .contact-link:hover { color:var(--accent); }
+  .tagline { text-align:center; padding:0 3vw 28px; font-size:.85rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  #menu { position:fixed; inset:0; right:var(--sbw,0px); z-index:50; z-index:50; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:90px 24px 40px; overflow-y:auto; }
+  #menu[hidden] { display:none; }
+  body.menu-open { overflow:hidden; padding-right:var(--sbw,0px); } /* --sbw = scrollbar width, so nothing shifts when scroll is locked */
+  #menu a { padding:4px 0; font-size:clamp(2rem,7vw,4.2rem); font-weight:800; line-height:1.05; letter-spacing:-.04em; text-transform:uppercase; color:var(--fg); }
+  #menu a:hover, #menu a:focus-visible { color:var(--accent); outline:none; }
+  #menu .sub { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 32px; margin-top:36px; }
+  #menu .sub a { font-size:.85rem; font-weight:500; letter-spacing:.14em; color:var(--muted); }
+  nav a { color:var(--muted); transition:color .15s; }
+  nav a:hover { color:var(--fg); }
 
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/vendor.css">
-    <link rel="stylesheet" href="css/main.css">
+  /* Grid */
+  .grid { display:grid; grid-template-columns:1fr; gap:0px; padding:0 4px; }
+  @media (min-width:600px)  { .grid { grid-template-columns:repeat(2,1fr); } }
+  @media (min-width:900px)  { .grid { grid-template-columns:repeat(3,1fr); } } /* stays at 3 on any wider screen */
+  .grid[hidden] { display:none; }
+  .grid.small { margin-top:0px; grid-template-columns:repeat(2,1fr); }
+  @media (min-width:600px)  { .grid.small { grid-template-columns:repeat(3,1fr); } }
+  @media (min-width:900px)  { .grid.small { grid-template-columns:repeat(var(--small-cols,4),1fr); } } /* change 4 to 5 or 6 for smaller tiles */
+  .small .info { padding:10px 12px; }
+  .small .info h3 { font-size:.85rem; line-height:1.25; }
+  .small .info p { font-size:.72rem; }
+  .small .info .play { top:8px; right:10px; font-size:.6rem; }
+  .tile { position:relative; aspect-ratio:16/9; overflow:hidden; background:linear-gradient(135deg,#1c1c1c,#2a2a2a); cursor:pointer; border:0; display:block; width:100%; color:inherit; font:inherit; text-align:left; }
+  @media (min-width:600px) { .tile.feature { grid-column:span 2; } }
+  @media (min-width:900px) { .tile.feature { grid-row:span 2; aspect-ratio:auto; } } /* 2 cols x 2 rows = still 16:9 */
+  .tile.feature .info h3 { font-size:1.4rem; }
+  .tile[data-novideo] { cursor:default; }
+  .tile img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s ease; }
+  .tile:hover img, .tile:focus-visible img { transform:scale(1.05); } /* tile has overflow:hidden, so the grid never shifts */
+  @media (prefers-reduced-motion:reduce) { .tile img { transition:none; } .tile:hover img { transform:none; } }
+  .tile .info { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:16px 18px;
+                background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.1) 60%); opacity:0; transition:opacity .2s; }
+  .tile:hover .info, .tile:focus-visible .info { opacity:1; }
+  .tile:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+  .info h3 { font-size:1.05rem; font-weight:600; }
+  .info p { font-size:.85rem; color:#cfcfcf; }
+  .info .play { position:absolute; top:14px; right:16px; font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+  /* touch devices have no hover: always show the caption */
+  @media (hover:none) { .tile .info { opacity:1; background:linear-gradient(to top,rgba(0,0,0,.8),transparent 55%); } }
 
-    <!-- script
-    ================================================== -->
-    <script src="js/modernizr.js"></script>
-    <script src="js/pace.min.js"></script>
+  /* Sections */
+  section { max-width:900px; margin:0 auto; padding:88px 24px 24px; }
+  section h2 { font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); margin-bottom:20px; font-weight:500; }
+  section p { margin-bottom:1em; color:#cfcfcf; }
+  section a.link { color:var(--accent); }
+  .about-body { display:flex; gap:32px; align-items:flex-start; }
+  .headshot { flex:0 0 200px; width:200px; aspect-ratio:4/5; object-fit:cover; display:block; }
+  @media (max-width:640px) { .about-body { flex-direction:column; } .headshot { width:160px; flex-basis:auto; } }
 
-    <!-- favicons
-    ================================================== -->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+  /* Contact form panel */
+  dialog.panel { width:min(480px,92vw); background:#161616; border:1px solid #2a2a2a; color:var(--fg); padding:0; }
+  .panel-body { padding:30px 28px 28px; }
+  .panel .close { top:6px; right:12px; }
+  .panel h2 { font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); font-weight:500; margin-bottom:20px; }
+  .panel label { display:block; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:14px 0 6px; }
+  .panel input, .panel textarea { width:100%; background:#0e0e0e; border:1px solid #333; color:var(--fg); font:inherit; padding:10px 12px; border-radius:0; }
+  .panel input:focus, .panel textarea:focus { outline:2px solid var(--accent); outline-offset:-1px; }
+  .panel textarea { min-height:140px; resize:vertical; }
+  .panel .send { margin-top:20px; background:var(--accent); color:#000; border:0; font:inherit; font-weight:600; letter-spacing:.1em; text-transform:uppercase; font-size:.8rem; padding:12px 26px; cursor:pointer; }
+  .panel .send:disabled { opacity:.5; cursor:default; }
+  .panel .hp { position:absolute; left:-9999px; }
+  #formStatus { margin-top:16px; font-size:.9rem; min-height:1.4em; }
+  footer .social { display:flex; justify-content:center; gap:28px; margin-bottom:18px; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; }
+  footer .social a:hover { color:var(--fg); }
+  footer { text-align:center; color:var(--muted); font-size:.75rem; padding:64px 24px 40px; }
 
+  /* Video modal */
+  dialog { border:0; background:transparent; width:min(1100px,94vw); max-width:none; margin:auto; overflow:visible; }
+  dialog::backdrop { background:rgba(0,0,0,.88); }
+  .frame { position:relative; aspect-ratio:16/9; background:#000; }
+  .frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .cap { padding:12px 2px; font-size:.9rem; color:#cfcfcf; }
+  .close { position:absolute; top:-38px; right:0; background:none; border:0; color:var(--fg); font-size:1.8rem; cursor:pointer; line-height:1; }
+</style>
 </head>
-
-<body id="top">
-
-    <!-- header
-    ================================================== -->
-    <header class="s-header">
-
-        <div class="header-logo">
-            <a class="site-logo" href="index.html"><img src="images/cb_logo_master_sm.png" alt="Homepage"></a>
-        </div>
-
-        <nav class="header-nav-wrap">
-            <ul class="header-nav">
-                <li class="current"><a class="smoothscroll"  href="#home" title="home">Home</a></li>
-                <li><a class="smoothscroll"  href="#about" title="about">About</a></li>
-                <li><a class="smoothscroll"  href="#filmography" title="blog">Filmography</a></li>
-                <li><a class="smoothscroll"  href="#reels" title="works">Portfolio</a></li>
-                <li><a class="smoothscroll"  href="#contact" title="contact">Contact</a></li>
-            </ul>
-        </nav>
-
-        <a class="header-menu-toggle" href="#0"><span>Menu</span></a>
-
-    </header> <!-- end s-header -->
-
-
-   <!-- home
-   ================================================== -->
-   <section id="home" class="s-home page-hero target-section" data-parallax="scroll" data-image-src="images/felix-mooneeram-evlkOfkQ5rE-unsplash.jpg" data-natural-width=1536 data-natural-height=864 data-position-y=center>
-
-        <div class="overlay"></div>
-        <div class="shadow-overlay"></div>
-
-        <div class="home-content">
-
-            <div class="row home-content__main">
-
-                <h1>
-                    Conor Byrne
-                </h1>
-                <h3>Film and VFX Editor</h3>
-                
-                <div class="home-content__scroll">
-                    <a href="#about" class="scroll-link smoothscroll">
-                        <span>Scroll Down</span>
-                    </a>
-                </div>
-
-            </div>
-
-        </div> <!-- end home-content -->
-
-        <ul class="home-social">
-            <li>
-                <a href="#"><i class="fab fa-facebook-square fa-2x" aria-hidden="true"></i><span>Facebook</span></a>
-            </li>
-            <li>
-                <a href="#"><i class="fab fa-twitter fa-2x" aria-hidden="true"></i><span>Twiter</span></a>
-            </li>
-            <li>
-                <a href="#"><i class="fab fa-instagram fa-2x" aria-hidden="true"></i><span>Instagram</span></a>
-            </li>
-            <li>
-                <a href="https://www.imdb.com/name/nm3609851/"><i class="fab fa-imdb fa-2x" aria-hidden="true"></i><span>Imdb</span></a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/mrconorbyrne/"><i class="fab fa-linkedin fa-2x" aria-hidden="true"></i><span>Linkedin</span></a>
-            </li>
-        </ul> 
-        <!-- end home-social -->
-
-    </section> <!-- end s-home -->
-
-
-   	<!-- Modal Popup
-	   ========================================================= -->
-
-    <div id="video-popup-tfa" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-         <iframe width="854" height="480" src="https://www.youtube.com/embed/OM58kkZpTNw" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-         
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-	       <div id="video-popup-tlj" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-	   
-	   <iframe width="854" height="480" src="https://www.youtube.com/embed/q6FXNz-eYv0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-	       <div id="video-popup-val" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-	   
-		<iframe width="1050" height="591" src="https://www.youtube.com/embed/eT_dC8sHYRA" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-	   	<div id="video-popup-grm" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-	   
-	   <iframe width="690" height="388" src="https://www.youtube.com/embed/sxooFd9ewEs" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-	   
-	    </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-    <div id="video-popup-gfx" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-            <iframe src="http://player.vimeo.com/video/18726696?title=0&amp;byline=0&amp;portrait=0&amp;color=faec09" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> 
-         
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-	<div id="video-popup-wwz" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-            <iframe src="http://player.vimeo.com/video/70047979?title=0&amp;byline=0&amp;portrait=0&amp;color=faec09" width="680" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> 
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div>
-	   
-	<div id="video-popup-wgh" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-            <iframe src="http://player.vimeo.com/video/17174257?title=0&amp;byline=0&amp;portrait=0&amp;color=faec09" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> 
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div> 
-	   
-	   	<div id="video-popup-birds" class="popup-modal mfp-hide">
-
-		   <div class="fluid-video-wrapper">
-            <iframe src="http://player.vimeo.com/video/69809728?title=0&amp;byline=0&amp;portrait=0&amp;color=faec09" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> 
-         </div>		     
-
-         <a class="close-popup">Close</a>         
-
-	   </div> 
-	   <!-- /video-popup -->  	 	
-
- 
-
-    <!-- about
-    ================================================== -->
-    <section id="about" class="s-about target-section">
-        
-        <div class="row narrow section-intro has-bottom-sep">
-            <div class="col-full text-center">
-                <h3>About</h3>
-                            </div>
-        </div>
-
-        <div class="row about-content">
-
-            <div class="col-nine tab-full left">
-
-				<p>Born and raised in Dublin, I began my career as an assistant editor at Independent Pictures, right after College. I worked my way up to series editor and edited over 50 hours of prime time TV for the national broadcaster before moving to Canada and working freelance for a year. While there, I assisted on several features, shorts and documentaries before editing the feature documentary <em>With Glowing Hearts</em>.</p>
- 
-                <p>I moved to London In 2012 and worked at MPC Film as a lead VFX editor on several features including <em>World War Z</em> and <em>Guardians of the Galaxy</em>. In 2015, I was got the opportunity to start up the editorial department at the newly opened Industrial Light and Magic London Offices, and was lead editor on <em>Spectre</em> and <em>Star Wars The Force Awakens</em>.</p>
-                
-                <p>In 2016 I was offered the opportunity to move to ILM Vancouver to start up the editorial department there also and have completed work on <em>Only the Brave</em>, Martin Scorsese's <em>Silence</em> and <em>Star Wars The Last Jedi</em> among others.</p>
-
-                <p>I left ILM in 2020 to do some travelling and worked freelance on some exciting projects such as being on-set editor on <em>Abba Voyage</em>, which was a wonderful experience.</p>
-
-                <p>Most recently I've spent 2 years working freelance at Goodbye Kansas working on <em>See Season 3</em> and <em>Jack Ryan</em> and others. I also developed GBKs near set editorial workflow, working closely with the Motion Capture team, and completing several exciting upcoming projects. More to come on those in due course.</p>
-
-                <p>I got the opportunity at GBK to develop a lot of python tools for the editorial dept, working closely with the pipeline department, and shipped multiple tools that integrate with Nuke Studio/Hiero, Avid/Premiere/Resolve and Ftrack. I also developed several standalone workflow tools and imporved my python skills significantly, something I hope to continue in the future.</p>
-            </div>
-
-                <div class="col-three tab-full right">
-                    <img src="images/avatars/conor.jpg" alt="Author image" class="about__avatar">
-
-                    </div>
-                </div>
-            </div>
-            
-            
-
-        </div> <!-- end about-content -->
-
-        <div class="row about-content about-content--buttons">
-
-            <div class="col-three tab-centre">
-                <a href="http://www.conorbyrne.com/resume_2023.pdf" class="btn btn--primary full-width">Download My Resume</a>
-            </div>
-
-        </div> <!-- end about-content buttons -->
-
-        <div class="row about-content about-content--timeline">
-
-            <div class="col-full text-center">
-                <h3>My Work Experience.</h3>
-            </div>
-
-            <div class="col-six tab-full left">
-                <div class="timeline">
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">Jan 2020 - 2023</p>
-                            <h3>Freelance Editor</h3>
-                            <h5>Film and VFX Editor</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>I am currently working as a freelance Film and VFX editor and since 2020 I've completed work on projects such as Abba Voyage, See season 3 and Jack Ryan. 
-                            I spent 2 years freelancing for Goodbye Kansas, and edited several upcoming, unanounced projects.</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">Jan 2015 - 2020</p>
-                            <h3>ILM Vancouver</h3>
-                            <h5>Lead Editor</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>I wasthe lead editor at Industrial light & Magic Vancouver. I moved to Canada in 2016 to start up and head the editorial department where I hired, trained and actively mentored three other editors, and I supervised all editorial output from the studio.</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">2014</p>
-                            <h3>ILM London</h3>
-                            <h5>Lead Editor</h5>
-                        </div>
-                        <div class="timeline__desc">	
-                            <p>Prior to coming to Canada I was hired to start the editorial department in the newly opened ILM London offices. As the sole editor I was in charge of the editorial output for all shows, including Ant Man, The Force Awakens and Spectre.</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                </div> <!-- end timeline -->
-            </div> <!-- end left -->
-
-            <div class="col-six tab-full right">
-                <div class="timeline">
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">2011 - 2014</p>
-                            <h3>MPC Film London</h3>
-                            <h5>Senior Editor</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>For four years prior to joining ILM I worked as a senior vfx effects editor at MPC film London. I was lead editor on X-men First Class, John Carter, Man of Steel, World War Z and  Guardians of the Galaxy, leading teams of between 2 and 5 editors.</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">2004 - 2010</p>
-                            <h3>Various</h3>
-                            <h5>Freelance Editor</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>In 2010 I spent a year freelancing in Canada and worked on several feature films, documentaries, reality TV shows and several corporate projects. I started my career as an editor in Ireland’s largest independent production company, Independent Pictures, where I created over 40 hours of primetime TV and worked my way up to senior series editor.</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                </div> <!-- end timeline -->
-            </div> <!-- end right -->
-
-        </div> <!-- end about-content timeline -->
-
-    </section> <!-- end about -->
-  
-  
-    <!-- filmography
-    ================================================== -->
-    <section id="filmography" class="s-filmography target-section">
-        
-        <div class="row narrow section-intro has-bottom-sep">
-            <div class="col-full text-center">
-                <h3>Selected Filmography</h3>
-                            </div>
-        </div>
-        
-        <div class="row filmography-content filmography-content-film">
-            <div class="col-six tab-full left">
-                <h3>FILM / STREAMING.</h3>
-           	 </div>
-            </div>
-
-        <div class="row filmography-content">
-
-            <div class="col-six tab-full left">
-
-                <ul>
-                    <li><h5>One Piece (2023)</h5></li>
-                    <li>Lead VFX editor - GBK</li>
-                    <li><h5>Dr Who S14 (2023)</h5></li>
-                    <li>Lead VFX editor - GBK</li>
-                    <li><h5>See (2022)</h5></li>
-                    <li>Lead VFX editor - GBK</li>
-                    <li><h5>Tom Clancy's Jack Ryan (2022)</h5></li>
-                    <li>Lead VFX editor - GBK</li>
-                    <li><h5>Carnival Row S2 (2022)</h5></li>
-                    <li>Lead VFX editor - GBK</li>
-                    <li><h5>Abba Voyage (2022)</h5></li>
-                    <li>Editor / VFX editor - Freelance</li>
-                    <li><h5>Aladdin (2019)</h5></li>
-					<li>Lead Editor - ILM</li>
-					<li><h5>Jurassic World: Fallen Kingdom (2018) </h5></li>
-					<li>Lead Editor - ILM</li>
-					<li><h5>Star Wars - The Last Jedi (2017) </h5></li>
-					<li>Lead Editor - ILM  </li>
-       				<li>*Academy Award Nominee for Best Visual Effects 2018</li>
-					<li><h5>Only The Brave (2017)</h5></li>
-					<li>Lead Editor - ILM </li>
-					<li><h5>Silence (2017)</h5></li>
-					<li>Lead Editor - ILM</li>
-					<li><h5>Star Wars - The Force Awakens (2015)</h5></li>
-					<li>Lead Editor - ILM  </li>
-					<li>*Academy Award Nominee for Best Visual Effects 2016</li>
-					<li><h5>Spectre (2015)</h5></li>
-					<li>Lead Editor - ILM</li>
-                </ul>
-            </div>
-
-                <div class="col-six tab-full right">
-                 <ul>
-                    <li><h5>The Jungle Book (2015)</h5></li>
-                    <li>Senior Visual Effects Editor - MPC</li>
-                    <li><h5>Guardians of the Galaxy (2014)</h5></li>
-                    <li>Senior Visual Effects Editor - MPC </li>
-                    <li>*Academy Award Nominee for Best Visual Effects 2014</li>
-                    <li><h5>Cinderella (2014)</h5></li> 
-					<li>Previz Editor - MPC</li>
-					<li><h5>World War Z (2013)</h5></li>
-					<li>Senior Visual Effects & Previz Editor - MPC</li>
-					<li><h5>Man of Steel (2013)</h5></li>
-					<li>Senior Visual Effects Editor - MPC </li>
-					<li><h5>The Man Who Was Full of Birds (2013)</h5></li>
-					<li>Editor, Visual Effects - Edgewax </li>
-					<li>* Nominee best short Isle of White & Glasgow 2014</li>
-					<li><h5>X-Men: First Class (2011)</h5></li>
-					<li>Senior Visual Effects Editor - MPC </li>
-					<li><h5>With Glowing Hearts (2010)</h5></li>
-					<li>Editor, Motion Gfx - Animal Mother Films	</li>
-					<li><h5>Love Shines (2010)</h5></li>
-					<li>Assistant Editor - Paperny Films  </li>
-					<li>* Premiered VIFF 2010. Nominee HotDocs, VIFF, MAUI, SXSW</li>
-					<li><h5>The Closer You Get to Canada (2010)</h5></li>
-					<li>Assistant Editor - Simplicity Media  </li>
-					<li>* VIFF 2010  & TIFF 2010. Leo award winner 2011</li>
-					<li><h5>Circle of Pain (2009)</h5></li>
-					<li>Assistant Editor, Editor, GFX, VFX - Legacy Filmworks</li>
-			</ul>                    
-				</div>
-                </div>
-            </div>
-            
-         <div class="row filmography-content filmography-content-film">
-            <div class="col-six tab-full left">
-                <h3>BROADCAST.</h3>
-           	 </div>
-           	<div class="col-six tab-full right">
-                <h3>COMMERCIAL.</h3>
-           	 </div>
-            </div>
-            
-                  <div class="row filmography-content">
-
-            <div class="col-six tab-full left">
-
-                <ul>
-                <li><h5>Dust Up (8*25) (2010) </h5></li>
-					<li>Editor, Motion GFX - Bravo - Paperny Films</li>
-					<li><h5>Fairy Gown Mother (Pilot) (2010) </h5></li>
-					<li>Editor - Lifestyle - Paperny Films</li>
-					<li><h5>Iceman (Pilot) (2010) </h5></li>
-					<li>Editor - Bravo - Paperny Films</li>
-					<li><h5>The Dealers (8x25') (2009)</h5></li>
-					<li>Online Editor - RTÉ 1 - Independent Pictures</li>
-					<li><h5>The Cost of Living (7x25') (2008) </h5></li>
-					<li>Offline editor, GFX - TG4 - Independent Pictures</li>
-					<li><h5>O' Kane's Coast (10x25') (2008) </h5></li>
-					<li>Offline editor, GFX - TG4 - Independent Pictures</li>
-					<li><h5>Overseas 1 & 2 (12x25') (2007/8)</h5></li>
-					<li>Offline & online editor, GFX - TG4 - Independent Pictures</li>
-					<li><h5>The New Countryside 6 & 7 (46x25') (2007/8) </h5></li>
-					<li>Off & online editor, GFX - TG4 - Independent Pictures</li>
-
-                </ul>
-            </div>
-
-                <div class="col-six tab-full right">
-                 <ul><li><h5>Xbox Joyride (2010) </h5></li> 
-                	<li>Commercial for  Xbox Game</li>
-					<li>Editor, Motion GFX - Brudder Films</li>
-					<li><h5>Telus Mobility (2010) (4*3)</h5></li>
-					<li>Web videos for mobile provider</li>
-					<li>Editor - Blink Media</li>
-					<li><h5>Sterling & Joneve (2010) (2*7) </h5></li>
-					<li>In-store promo for retailer</li>
-					<li>Editor, Motion GFX - Waterfront Films</li>
-					<li><h5>PriceWaterhouseCooper 'The Perfect Pitch'(2006)</h5></li>
-					<li>Training Video</li>
-					<li>Motion graphics - Independent Pictures</li>
-			</ul>                    
-				</div>
-                </div>
-            </div>
-
-
-
-
-    </section> <!-- end filmography -->
-   
-    <!-- reel
-    ================================================== -->
-
-
-    <section id="reels" class="s-reels target-section">
-
-        <div class="row narrow section-intro has-bottom-sep">
-            <div class="col-full text-center">
-                <h3>PORTFOLIO</h3>
-                            </div>
-        </div>
-
-	<div class="row reels-content">
-
-		<div class="reels-container">
-  			<a href="#video-popup-tfa"><img src="images/tn/TNTFA.jpg" alt="TFA" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-
-		<div class="reels-container">
-  			<a href="#video-popup-tlj"><img src="images/tn/TNTLJ.jpg" alt="Graphic reel" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-		
-		<div class="reels-container">
-  			<a href="#video-popup-grm"><img src="images/tn/TNGRM.jpg" alt="Graphic reel" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-		
-		<div class="reels-container">
-  			<a href="#video-popup-val"><img src="images/tn/TNVAL.jpg" alt="Graphic reel" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-
-		<div class="reels-container">
-  			<a href="#video-popup-gfx"><img src="images/tn/TNGfx.jpg" alt="Graphic reel" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-
-		<div class="reels-container">
-  			<a href="#video-popup-wgh"><img src="images/tn/TNWGH.jpg" alt="With Glowing Hearts" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-
-		<div class="reels-container">
-  			<a href="#video-popup-birds"><img src="images/tn/TNTMWWFOB.jpg" alt="The man who was full of birds" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
-		
-		<div class="reels-container">
-  			<a href="#video-popup-wwz"><img src="images/tn/TNWWZ.jpg" alt="Worl War Z" class="reels-image" style="width:100%"></a>
-  			<div class="reels-middle">
-   				<div class="reels-text">Play</div>
-  			</div>
-		</div>
- 
-    </section> <!-- end s-reel -->
-
-
-
-
-    <!-- s-contact
-    ================================================== -->
-
-
-    <section id="contact" class="s-contact target-section">
-
-        <div class="overlay"></div>
-
-        <div class="row narrow section-intro">
-            <div class="col-full">
-                <h3>Contact</h3>
-                <h1>Reach out and say hi!.</h1>
-                
-            </div>
-        </div>
-
-        <div class="row contact__main">
-            <div class="col-eight tab-full contact__form">
-                <form name="contactForm" id="contactForm" method="post" action="">
-                    <fieldset>
-    
-                    <div class="form-field">
-                        <input name="contactName" type="text" id="contactName" placeholder="Name" value="" minlength="2" required="" aria-required="true" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <input name="contactEmail" type="email" id="contactEmail" placeholder="Email" value="" required="" aria-required="true" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <input name="contactSubject" type="text" id="contactSubject" placeholder="Subject" value="" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <textarea name="contactMessage" id="contactMessage" placeholder="message" rows="10" cols="50" required="" aria-required="true" class="full-width"></textarea>
-                    </div>
-                    <div class="form-field">
-                        <button class="full-width btn--primary">Submit</button>
-                        <div class="submit-loader">
-                            <div class="text-loader">Sending...</div>
-                            <div class="s-loader">
-                                <div class="bounce1"></div>
-                                <div class="bounce2"></div>
-                                <div class="bounce3"></div>
-                            </div>
-                        </div>
-                    </div>
-    
-                    </fieldset>
-                </form>
-
-                <!-- contact-warning -->
-                <div class="message-warning">
-                    Something went wrong. Please try again.
-                </div> 
-            
-                <!-- contact-success -->
-                <div class="message-success">
-                    Your message was sent, thank you!<br>
-                </div>
-                        
-            </div>
-            <div class="col-four tab-full contact__infos">
-                <h4 class="h06">Phone</h4>
-                <p>Cell CA: (+1) 604 366 3640<br>
-                Cell UK: (+44) 79 342 7714<br>
-                
-                </p>
-
-                <h4 class="h06">Email</h4>
-                <p>conorbyrne@me.com<br>
-                
-                </p>
-
-            </div>
-
-        </div>
-
-    </section> <!-- end s-contact -->
-
-
-    <!-- footer
-    ================================================== -->
-    <footer>
-        <div class="row">
-            <div class="col-full">
-
-                <div class="footer-logo">
-                    <a class="footer-site-logo" href="#0"><img src="images/cb_logo_master_sm.png" alt="Homepage"></a>
-                </div>
-
-                <ul class="footer-social">
-                    <li><a href="#0">
-                        <i class="fab fa-facebook fa-2x" aria-hidden="true"></i>
-                        <span>Facebook</span>
-                    </a></li>
-                    <li><a href="#0">
-                        <i class="fab fa-twitter fa-2x" aria-hidden="true"></i>
-                        <span>Twitter</span>
-                    </a></li>
-                    <li><a href="#0">
-                        <i class="fab fa-instagram fa-2x" aria-hidden="true"></i>
-                        <span>Instagram</span>
-                    </a></li>
-                    <li><a href="https://www.imdb.com/name/nm3609851/">
-                        <i class="fab fa-imdb" aria-hidden="true"></i>
-                        <span>Imdb</span>
-                    </a></li>
-                    <li><a href="https://www.linkedin.com/in/mrconorbyrne/">
-                        <i class="fab fa-linkedin fa-2x" aria-hidden="true"></i>
-                        <span>Linkedin</span>
-                    </a></li>
-                </ul>
-                    
-            </div>
-        </div>
-
-        <div class="row footer-bottom">
-
-            <div class="col-twelve">
-                <div class="copyright">
-                    <span>© Copyright Hola 2017</span> 
-                    <span>Design by <a href="https://www.styleshout.com/">styleshout</a></span>	
-                </div>
-
-                <div class="go-top">
-                <a class="smoothscroll" title="Back to Top" href="#top"><i class="im im-arrow-up" aria-hidden="true"></i></a>
-                </div>
-            </div>
-
-        </div> <!-- end footer-bottom -->
-
-    </footer> <!-- end footer -->
-
-
-    <!-- Java Script
-    ================================================== -->
-    <script src="js/jquery-3.2.1.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
-
+<body>
+
+  <header>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <h1><span>Conor</span><span>Byrne</span></h1>
+  <button class="contact-link" id="contactBtn" type="button">Contact</button>
+</header>
+<div class="tagline">Editor | Supervising Editor | Emmy &amp; Ifta Member</div>
+
+<nav id="menu" hidden aria-label="Main menu">
+  <a href="#about">About</a>
+  <a href="#" id="menuContact">Contact</a>
+  <a href="https://postcode.media" target="_blank" rel="noopener">Postcode</a>
+  <div class="sub">
+    <a href="https://www.imdb.com/name/nm3609851/" target="_blank" rel="noopener">IMDb</a>
+    <a href="https://www.linkedin.com/in/mrconorbyrne/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</nav>
+
+<main>
+  <div class="grid" id="work"></div>
+  <div class="grid small" id="more"></div>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about-body">
+    <img class="headshot" src="images/conor.jpg" alt="Conor Byrne" onerror="this.remove()">
+    <div>
+    <p>Dublin-born Editor and Supervising Editor with over 15 years' experience across film, television, animation and games.</p>
+    <p>For the past four years I've been at Goodbye Kansas, where I was the editor on <em>Indiana Jones and the Great Circle</em> and one of the editors on <em>Secret Level: The Outer Worlds</em>. Other credits include the ARC Raiders announcement trailer, Helldivers 2 and Destiny 2: The Edge of Fate, with two more game projects on the way.</p>
+    <p>Before that, I built the editorial departments at ILM London and Vancouver (<em>Star Wars: The Force Awakens and Last Jedi</em>, <em>Spectre</em>, <em>Silence</em>) after starting out in Irish broadcast and at MPC. Emmy and IFTA member.</p>
+    <p>Away from the cut, I build Premiere Pro extensions for editors at <a class="link" href="https://postcode.media" target="_blank" rel="noopener">Postcode</a>.</p>
+    <p><a class="link" href="resume_2023.pdf">Download resume</a></p>
+    </div></div>
+  </section>
+</main>
+
+<footer>
+  &copy; <span id="yr"></span> Conor Byrne
+</footer>
+
+<dialog id="contactDlg" class="panel" aria-label="Contact">
+  <div class="panel-body">
+    <button class="close" aria-label="Close contact form">&times;</button>
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <label for="cName">Name</label>
+      <input id="cName" name="name" required autocomplete="name">
+      <label for="cEmail">Email</label>
+      <input id="cEmail" name="email" type="email" required autocomplete="email">
+      <label for="cMsg">Message</label>
+      <textarea id="cMsg" name="message" required></textarea>
+      <input type="hidden" name="_subject" value="Portfolio contact form">
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="send" type="submit">Send</button>
+      <div id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="player" aria-label="Video player">
+  <button class="close" aria-label="Close video">&times;</button>
+  <div class="frame"><iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="Video"></iframe></div>
+  <div class="cap"></div>
+</dialog>
+
+<script>
+/*
+  EDIT THIS LIST. One entry per thumbnail.
+  thumb:  path to a 16:9 image (1280x720 recommended). Missing images fall back to a dark tile.
+  video:  optional. { yt: "VIDEO_ID" } or { vimeo: "VIDEO_ID" }. No video = tile is hover-only.
+*/
+const BASE = "images/tn/";
+const projects = [
+  { title: "Helldivers 2", role: "Creative Editor", thumb: "TNHLDVRS.jpg", video: { yt: "rLVvD9bef6I" } },
+  { title: "Indiana Jones and the Great Circle", role: "Creative Editor", thumb: "TNINDY.jpg", video: { yt: "sq97d1RkdRM" } },
+  { title: "Secret Level: The Outer Worlds", role: "Onset Editor & Editor", thumb: "TNSLOW.jpg", video: { yt: "oz3gAz4RTVM" } },
+  { title: "World of Warcraft", role: "Supervising Editor", thumb: "TNSING.jpg", video: { yt: "19LesCL7dus" } },
+  { title: "Abba Voyage", role: "Onset Editor & Creative Editor", thumb: "TNABBA.jpg", video: { yt: "2AVOUt_n6t8" } },
+  { title: "Arc Raiders: Launch Trailer", role: "Creative Editor", thumb: "TNARC.jpg", video: { yt: "sfufcWOh2LE" } },
+  { title: "Destiny 2", role: "Supervising Editor", thumb: "TNDEST.jpg", video: { yt: "PqicEwg2qEc" } },
+  { title: "Ghost of Yotei", role: "Supervising Editor", thumb: "TNYOTEI.jpg", video: { yt: "AgTYIkr-GR0" } },
+  { title: "Aladdin (2019)", role: "Lead Editor, ILM", thumb: "TNALDN.jpg", video: { yt: "JcMtWwiyzpU" } },
+  { title: "Star Wars: The Last Jedi (2017)", role: "Lead Editor, ILM", thumb: "TNTLJ.jpg", video: { yt: "q6FXNz-eYv0" } },
+  { title: "Star Wars: The Force Awakens (2015)", role: "Lead Editor, ILM", thumb: "TNTFA.jpg", video: { yt: "OM58kkZpTNw" } },
+  { title: "See (2022)", role: "Lead VFX Editor, Goodbye Kansas", thumb: "TNSEE.jpg" },
+  { title: "Tom Clancy's Jack Ryan (2022)", role: "Lead VFX Editor, Goodbye Kansas", thumb: "TNRYAN.jpg" },
+  { title: "Silence (2017)", role: "Lead Editor, ILM", thumb: "TNSILENCE.jpg" },
+  { title: "Guardians of the Galaxy (2014)", role: "Senior VFX Editor, MPC", thumb: "TNGUARD.jpg", video: { yt: "eT_dC8sHYRA" } },
+  { title: "Spectre (2015)", role: "Lead Editor, ILM", thumb: "TNSPECTRE.jpg" },
+  { title: "Only the Brave (2017)", role: "Lead Editor, ILM", thumb: "TNGRM.jpg" },
+  { title: "Valerian (2017)", role: "Lead Editor, ILM", thumb: "TNVAL.jpg", video: { yt: "sxooFd9ewEs" } },
+  { title: "World War Z (2013)", role: "Senior VFX & Previz Editor, MPC", thumb: "TNWWZ.jpg", video: { vimeo: "69809728" } },
+  { title: "Man of Steel (2013)", role: "Senior VFX Editor, MPC", thumb: "TNSUPER.jpg" },
+  { title: "X-Men: First Class (2011)", role: "Senior VFX Editor, MPC", thumb: "TNXMFC.jpg" },
+  { title: "Love Shines (2011)", role: "Assistant Editor", thumb: "TNLUVSH.jpg" },
+  { title: "With Glowing Hearts (2010)", role: "Editor, Motion Gfx", thumb: "TNWGH.jpg", video: { vimeo: "70047979" } },
+  // { title: "The Man Who Was Full of Birds (2013)", role: "Editor, Visual Effects", thumb: "TNTMWWFOB.jpg", video: { vimeo: "17174257" } },
+  // { title: "Graphics Reel", role: "Editor, Motion Graphics", thumb: "TNGfx.jpg", video: { vimeo: "18726696" } },
+];
+
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const embedUrl = v => v.yt
+  ? `https://www.youtube-nocookie.com/embed/${v.yt}?autoplay=1&rel=0`
+  : `https://player.vimeo.com/video/${v.vimeo}?autoplay=1&title=0&byline=0&portrait=0`;
+
+const LARGE_COUNT = 12; // first 12 are big (the 2x2 showreel counts as one); the rest go in the smaller grid below
+const tileHtml = (p, i) => `
+  <button class="tile${p.feature ? ' feature' : ''}" data-i="${i}" ${p.video ? '' : 'data-novideo'} aria-label="${esc(p.title)}, ${esc(p.role)}">
+    <img src="${BASE + p.thumb}" alt="" loading="lazy" onerror="this.remove()">
+    <span class="info">
+      ${p.video ? '<span class="play">&#9654; Play</span>' : ''}
+      <h3>${esc(p.title)}</h3>
+      <p>${esc(p.role)}</p>
+    </span>
+  </button>`;
+const render = (el, from, to) => {
+  el.innerHTML = projects.slice(from, to).map((p, k) => tileHtml(p, from + k)).join('');
+  if (from >= projects.length) el.hidden = true;
+};
+render(document.getElementById('work'), 0, LARGE_COUNT);
+render(document.getElementById('more'), LARGE_COUNT, projects.length);
+
+const dlg = document.getElementById('player');
+const frame = dlg.querySelector('iframe');
+const cap = dlg.querySelector('.cap');
+
+function openVideo(i) {
+  const p = projects[i];
+  if (!p || !p.video) return;
+  frame.src = embedUrl(p.video);
+  cap.textContent = `${p.title} — ${p.role}`;
+  dlg.showModal();
+}
+document.querySelector('main').addEventListener('click', e => {
+  const tile = e.target.closest('.tile');
+  if (tile) openVideo(+tile.dataset.i);
+});
+
+// Contact form (Formspree), sent in the background with fetch.
+const FORM_ENDPOINT = "https://formspree.io/f/mnpvndwg";
+const cdlg = document.getElementById('contactDlg');
+const form = document.getElementById('contactForm');
+const statusEl = document.getElementById('formStatus');
+document.getElementById('contactBtn').addEventListener('click', () => { statusEl.textContent = ''; cdlg.showModal(); });
+cdlg.querySelector('.close').addEventListener('click', () => cdlg.close());
+cdlg.addEventListener('click', e => { if (e.target === cdlg) cdlg.close(); });
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = form.querySelector('.send');
+  btn.disabled = true; statusEl.textContent = 'Sending…';
+  try {
+    const r = await fetch(FORM_ENDPOINT, {
+      method:'POST',
+      headers:{ 'Accept':'application/json', 'Content-Type':'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+    if (!r.ok) throw new Error(r.status);
+    statusEl.textContent = 'Thanks, your message has been sent.';
+    form.reset();
+  } catch (err) {
+    statusEl.textContent = 'Sorry, something went wrong. Please try again.';
+  }
+  btn.disabled = false;
+});
+
+const closePlayer = () => dlg.close();
+dlg.querySelector('.close').addEventListener('click', closePlayer);
+dlg.addEventListener('click', e => { if (e.target === dlg) closePlayer(); }); // backdrop click
+dlg.addEventListener('close', () => { frame.src = 'about:blank'; });         // stops playback
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Hamburger menu
+const menu = document.getElementById('menu'), menuBtn = document.getElementById('menuBtn');
+const setMenu = open => {
+  if (open && menu.hidden) { // measure the scrollbar before it disappears
+    document.documentElement.style.setProperty('--sbw', (window.innerWidth - document.documentElement.clientWidth) + 'px');
+  }
+  menu.hidden = !open;
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.textContent = open ? 'Close' : 'Menu';
+  document.body.classList.toggle('menu-open', open);
+};
+document.getElementById('menuContact').addEventListener('click', e => { e.preventDefault(); cdlg.showModal(); });
+menuBtn.addEventListener('click', e => { e.stopPropagation(); setMenu(menu.hidden); });
+menu.addEventListener('click', () => setMenu(false));
+document.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+</script>
 </body>
-
 </html>
